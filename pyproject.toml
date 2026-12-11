@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oci-manifest-referrer-validator"
+version = "1.0.0"
+description = "Deterministic OCI manifest, referrer, GC and replica-index convergence validator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+oci-manifest-referrer-validator = "oci_manifest_referrer_validator.cli:main"
+
+[tool.setuptools]
+packages = ["oci_manifest_referrer_validator"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
